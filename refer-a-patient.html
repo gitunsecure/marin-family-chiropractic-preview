@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refer a Patient | Marin Physicians, OB-GYNs, PTs &amp; Coaches | Marin Family Chiropractic</title>
+  <meta name="description" content="Direct B2B referral portal for Marin County OB-GYNs, midwives, doulas, pelvic floor physical therapists, physicians, and athletic coaches referring patients to Dr. Vicki Garfola, DC in Corte Madera." />
+  <link rel="canonical" href="https://www.marinfamilychiropractic.com/refer-a-patient.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Collaborative Marin Healthcare &middot; Dr. Vicki Garfola, DC (NPI 1194116509)</span>
+      <span>Direct Clinic Line / Text: <a href="tel:4154969303">(415) 496-9303</a></span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Marin Family Chiropractic Home">
+        <img src="assets/images/logo.png" alt="Marin Family Chiropractic" class="brand-logo" width="164" height="38" />
+      </a>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="shockwave-therapy.html">Shockwave Therapy</a>
+        <a href="prenatal-family.html">Prenatal &amp; Family</a>
+        <a href="meet-dr-vicki.html">Meet Dr. Vicki</a>
+        <a href="new-patients.html">New Patients</a>
+        <a href="fees-insurance.html">Fees &amp; Insurance</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Find Us</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:4154969303" class="header-phone">(415) 496-9303</a>
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.MFC.openBooking('chiro')">Book Online</button>
+        <button type="button" class="mobile-menu-btn" aria-label="Toggle Menu" onclick="window.MFC.toggleMobileMenu()">&#9776;</button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a>
+      <a href="shockwave-therapy.html">Shockwave Therapy</a>
+      <a href="prenatal-family.html">Prenatal &amp; Family</a>
+      <a href="refer-a-patient.html">Provider &amp; Coach Referrals</a>
+      <a href="contact.html">Contact &amp; Directions</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container" style="max-width:780px;margin:0 auto 0 0;">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Refer a Patient</span></div>
+        <p class="eyebrow">For Marin Clinicians, Birth Workers &amp; Athletic Coaches</p>
+        <h1>Collaborative care you can trust with your patients and athletes.</h1>
+        <p class="lead" style="margin-top:12px;">
+          Dr. Vicki Garfola, DC (Palmer West, NPI 1194116509) works seamlessly alongside Marin OB-GYNs, midwives, doulas, pelvic floor PTs, orthopedic providers, and local tennis/running coaches&mdash;with zero high-pressure sales plans and clear clinical communication.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-60-40">
+        <div class="card">
+          <h2 style="font-size:1.65rem;margin-bottom:6px;">Quick Provider / Coach Referral Note</h2>
+          <p class="muted" style="font-size:0.86rem;margin:0 0 18px;">Please omit sensitive PHI here; we&rsquo;ll reach out to welcome your patient or coordinate directly with your office.</p>
+          <form onsubmit="submitReferral(event)">
+            <div class="grid grid-2" style="gap:14px;">
+              <div class="form-group">
+                <label for="r-prov">Your Name &amp; Credentials</label>
+                <input id="r-prov" type="text" required class="form-control" placeholder="Dr. / PT / Coach Name" />
+              </div>
+              <div class="form-group">
+                <label for="r-org">Practice, Club or Studio</label>
+                <input id="r-org" type="text" required class="form-control" placeholder="e.g., MarinHealth / Harbor Point" />
+              </div>
+            </div>
+            <div class="grid grid-2" style="gap:14px;">
+              <div class="form-group">
+                <label for="r-contact">Your Email or Phone</label>
+                <input id="r-contact" type="text" required class="form-control" placeholder="office@clinic.com" />
+              </div>
+              <div class="form-group">
+                <label for="r-type">Referral Focus</label>
+                <select id="r-type" class="form-control">
+                  <option>PiezoWave 2 Focal Shockwave (Tendonitis / Plantar Fasciitis)</option>
+                  <option>Prenatal / Postpartum Gentle Chiropractic</option>
+                  <option>Spine, Soft Tissue (ART/Graston) &amp; Rehab</option>
+                  <option>Request Printed Referral Cards for Our Office</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="r-notes">Coordination Notes (Non-PHI)</label>
+              <textarea id="r-notes" rows="3" class="form-control" placeholder="Preferred follow-up communication or request to meet Dr. Vicki for coffee/lunch..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Referral / Request Cards</button>
+            <div id="ref-confirmed" style="display:none;margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--bg-mist);color:var(--brand-teal);font-size:0.86rem;font-weight:600;">
+              Thank you! Dr. Vicki&rsquo;s office has received your note (sandbox preview) and will follow up promptly.
+            </div>
+          </form>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <div class="card">
+            <p class="eyebrow" style="margin-bottom:8px;">Ideal Co-Management Referrals</p>
+            <ul class="check-list" style="font-size:0.88rem;">
+              <li>Chronic tendinopathies plateaued in PT (PiezoWave 2 Shockwave)</li>
+              <li>Pregnancy SI/pelvic/sciatica discomfort &amp; postpartum nursing strain</li>
+              <li>Complex spine histories needing gentle Activator/Thompson/Cox care</li>
+              <li>Runners, cyclists, and racquet athletes needing ART &amp; Graston</li>
+            </ul>
+          </div>
+          <div class="card" style="background:var(--bg-band);">
+            <strong style="display:block;margin-bottom:6px;font-size:0.9rem;">Direct Clinician Line</strong>
+            <p class="muted" style="margin:0;font-size:0.86rem;">
+              45 San Clemente Dr., Suite D230, Corte Madera<br />
+              Phone / Text: <strong>(415) 496-9303</strong><br />
+              Email: <strong>info@marinfamilychiropractic.com</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <div>&copy; 2026 Marin Family Chiropractic &middot; Corte Madera, CA</div>
+        <div><a href="index.html" style="color:#fff;">Home</a> &middot; <a href="shockwave-therapy.html" style="color:#fff;">Shockwave</a> &middot; <a href="prenatal-family.html" style="color:#fff;">Prenatal &amp; Family</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+  <script>
+    function submitReferral(e) {
+      e.preventDefault();
+      document.getElementById("ref-confirmed").style.display = "block";
+      window.MFC.track("provider_referral_submitted", { type: document.getElementById("r-type").value });
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
